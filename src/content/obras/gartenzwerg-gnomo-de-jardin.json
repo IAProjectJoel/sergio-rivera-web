@@ -1,5 +1,4 @@
 {
-  "orden": 101,
   "titulo": "Gartenzwerg(gnomo de jardín)",
   "titulo_en": "",
   "imagenes": [
@@ -8,8 +7,8 @@
   "tipo": "original",
   "edicion": "",
   "edicion_en": "",
-  "estado": "disponible",
-  "precio_eur": 300,
+  "estado": "vendida",
+  "precio_eur": null,
   "alto_cm": 26.5,
   "ancho_cm": 21.5,
   "profundidad_cm": 1,
@@ -21,5 +20,6 @@
   "descripcion": "",
   "descripcion_en": "",
   "destacada": false,
+  "orden": 101,
   "publicada": true
 }
