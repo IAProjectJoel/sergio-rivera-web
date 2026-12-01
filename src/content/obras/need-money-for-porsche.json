@@ -1,16 +1,25 @@
 {
-  "destacada": false,
   "titulo": "Need money for Porsche",
-  "coleccion": "porsche",
-  "tecnica": "Técnica mixta sobre madera",
-  "tecnica_en": "Mixed media on wood",
-  "alto_cm": 21.5,
-  "ancho_cm": 26.5,
-  "enmarcada": true,
-  "precio_eur": 300,
-  "estado": "disponible",
+  "titulo_en": "",
   "imagenes": [
     "/src/assets/obras/need-money-for-porsche-01.jpg"
   ],
-  "orden": 8
+  "tipo": "original",
+  "edicion": "",
+  "edicion_en": "",
+  "estado": "disponible",
+  "precio_eur": 750,
+  "alto_cm": 21.5,
+  "ancho_cm": 26.5,
+  "profundidad_cm": null,
+  "enmarcada": true,
+  "tecnica": "Técnica mixta sobre madera",
+  "tecnica_en": "Mixed media on wood",
+  "anio": null,
+  "coleccion": "porsche",
+  "descripcion": "",
+  "descripcion_en": "",
+  "destacada": false,
+  "orden": 8,
+  "publicada": true
 }
