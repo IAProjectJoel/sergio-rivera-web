@@ -5,15 +5,16 @@ titulo: Sergio Rivera Martínez
 subtitulo: Pintor · Madrid
 retrato: /src/assets/retrato-sergio.jpg
 exposiciones:
-  - 'Representado por Galería Herraiz (Madrid) — 2025-2026'
-  - 'Formo parte de los espacios del nuevo Centro Porsche Barcelona con mi obra dedicada a Porsche'
-  - 'Feria de Estampa, Madrid — 2024'
-  - 'Diferentes exposiciones en Espacio Beny — 2023-2024'
-  - 'Exposición "Ciclamen", Galería Léucade — 2024'
-  - 'Exposición "Setenta y Dos", Galería El Punto Rojo'
-  - 'Exposición colectiva "Hashtag3", Galería Léucade'
-  - 'Exposición colectiva "Esencial", Galería Léucade'
-  - 'Obra "Geronimo", mención a la mejor obra plástica de género western — Almería Western Film Festival, 2017'
+  - 2026 Exposición colectiva "Petit" Galeria Herraíz
+  - Representado por Galería Herraiz (Madrid) — 2025-2026
+  - Formo parte de los espacios del nuevo Centro Porsche Barcelona con mi obra dedicada a Porsche
+  - Feria de Estampa, Madrid — 2024
+  - Diferentes exposiciones en Espacio Beny — 2023-2024
+  - Exposición "Ciclamen", Galería Léucade — 2024
+  - Exposición "Setenta y Dos", Galería El Punto Rojo
+  - Exposición colectiva "Hashtag3", Galería Léucade
+  - Exposición colectiva "Esencial", Galería Léucade
+  - Obra "Geronimo", mención a la mejor obra plástica de género western — Almería Western Film Festival, 2017
 ---
 
 Soy Sergio Rivera Martínez, artista de Madrid. Podría decirse que pinto desde que nací.
