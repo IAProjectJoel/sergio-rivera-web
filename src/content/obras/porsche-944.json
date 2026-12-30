@@ -1,17 +1,25 @@
 {
-  "destacada": false,
   "titulo": "Porsche 944",
-  "coleccion": "porsche",
-  "anio": 2024,
-  "tecnica": "Óleo sobre lienzo",
-  "tecnica_en": "Oil on canvas",
-  "alto_cm": 55,
-  "ancho_cm": 45,
-  "enmarcada": false,
-  "precio_eur": 450,
-  "estado": "disponible",
+  "titulo_en": "",
   "imagenes": [
     "/src/assets/obras/porsche-944-01.jpg"
   ],
-  "orden": 10
+  "tipo": "original",
+  "edicion": "",
+  "edicion_en": "",
+  "estado": "disponible",
+  "precio_eur": 450,
+  "alto_cm": 55,
+  "ancho_cm": 45,
+  "profundidad_cm": null,
+  "enmarcada": false,
+  "tecnica": "Óleo sobre lienzo",
+  "tecnica_en": "Oil on canvas",
+  "anio": 2024,
+  "coleccion": "porsche",
+  "descripcion": "",
+  "descripcion_en": "",
+  "destacada": false,
+  "orden": 10,
+  "publicada": false
 }
